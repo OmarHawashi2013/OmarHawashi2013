@@ -24,7 +24,4 @@ Reach me
 
 
 <a href="https://discord.com/users/omarhawash79366"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-<a href="hawash-hq.github.io">website</a>
-
----
-By the way, I am a web developer that can make static web pages using (HTML/CSS/JS) like that <a href="hawash-hq.github.io">website</a>
+<a href="hawash-hq.github.io">website</a><img src="https://img.shields.io/badge/Website-7289DA?style=for-the-badge&logo=website&logoColor=white" alt="Discord"></a>
