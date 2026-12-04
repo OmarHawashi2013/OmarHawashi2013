@@ -26,5 +26,5 @@ Reach me
 <a href="https://discord.com/users/omarhawash79366"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 
 ---
-Take a look
+Take a look at
 <a href="https://hawash-hq.github.io/index.html">My Website</a>
