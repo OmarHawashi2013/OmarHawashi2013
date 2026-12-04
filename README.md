@@ -6,19 +6,19 @@
   
   
 </p>
-<p align="center">ahh, reminds me of my favorite 8 bit device, Commodore 64</p><br>
+<p align="center">Ahh, reminds me of my favorite 8 bit device, Commodore 64</p><br>
 
 
-Hello, I'm Omar Hawash, A windows programmer and i like languages like
+Hello, I'm Omar Hawash, A Windows programmer and i like languages like
 * **C/C++**
 * **x86 Assembly**
 
-Beyond that i am a game devloper and i can do pixel art and make soundtracks
+Beyond that I am a game developer and i can do pixel art and make soundtracks
 
 
-And in my free time i like playing some chess or playing old games like commander keen 4 or jazz jackrabbit
+And in my free time i like playing some chess or playing old games like Commander Keen 4 or Jazz Jackrabbit
 
-And I made my Own Engine
+And I made my own Engine
 ---
 Reach me
 
