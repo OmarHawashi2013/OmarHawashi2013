@@ -24,7 +24,7 @@ Reach me
 
 
 <a href="https://discord.com/users/omarhawash79366"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-<a href="https://www.youtube.com/@OmarHawash2013"><img src="https://img.shields.io/badge/Youtube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Youtube"></a>
+<a href="https://www.youtube.com/@OmarHawash2013"><img src="https://img.shields.io/badge/Youtube-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="Youtube"></a>
 
 
 ---
